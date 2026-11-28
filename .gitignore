@@ -1,0 +1,13 @@
+# Ignore all audio files
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.flac
+*.wma
+
+# OS generated files
+Thumbs.db
+desktop.ini
+.DS_Store
