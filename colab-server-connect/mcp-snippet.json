@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "colab-mcp": {
+      "command": "E:\\colab\\colab-server-connect\\.venv\\Scripts\\colab-mcp.exe",
+      "args": [
+        "--log",
+        "E:\\colab\\colab-server-connect\\logs"
+      ]
+    }
+  }
+}
